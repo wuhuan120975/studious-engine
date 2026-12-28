@@ -1,0 +1,18 @@
+# 仅忽略明显的凭据和会话文件
+.env
+.env.*
+**/*token*
+**/*cookie*
+**/*session*
+**/*.key
+**/*.pem
+**/微信 Files/**
+**/WeChat Files/**
+**/客户资料/**
+**/订单资料/**
+**/代理订阅/**
+
+# 本地运行环境和缓存
+.venv/
+**/__pycache__/
+**/.pytest_cache/
